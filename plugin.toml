@@ -1,0 +1,29 @@
+id = "littensy.charmed-icons"
+name = "Charmed Icons"
+version = "0.10.0"
+description = "Charming pastel file and folder icon themes, ported from the VS Code Charmed Icons."
+authors = ["littensy (original author)", "OpenIDEA port"]
+license = "MIT"
+homepage = "https://github.com/littensy/charmed-icons"
+categories = ["icon-themes"]
+engines.openidea = "^1.0"
+
+[[contributes.iconThemes]]
+id = "charmed"
+label = "Charmed"
+path = "themes/base/theme.json"
+
+[[contributes.iconThemes]]
+id = "charmed-light"
+label = "Charmed Light"
+path = "themes/light/theme.json"
+
+[[contributes.iconThemes]]
+id = "charmed-soft"
+label = "Charmed Soft"
+path = "themes/soft/theme.json"
+
+[[contributes.iconThemes]]
+id = "charmed-warm"
+label = "Charmed Warm"
+path = "themes/warm/theme.json"
